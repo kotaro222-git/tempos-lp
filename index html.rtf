@@ -1,0 +1,706 @@
+{\rtf1\ansi\ansicpg932\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red236\green241\blue247;\red251\green0\blue7;
+\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red77\green80\blue85;
+\red24\green112\blue43;\red9\green60\blue148;}
+{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c94118\c95686\c97647;\cssrgb\c100000\c0\c0;
+\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c37255\c38824\c40784;
+\cssrgb\c9412\c50196\c21961;\cssrgb\c1569\c31765\c64706;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww23320\viewh19540\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "ja"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 TEMPOS - POS\uc0\u36899 \u21205 \u22411 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 \cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf9 \strokec9 <!-- Tailwind CSS -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf9 \strokec9 <!-- React & ReactDOM -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf9 \strokec9 <!-- Lucide Icons -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://unpkg.com/lucide-react/dist/umd/lucide-react.min.js"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf9 \strokec9 <!-- Babel for JSX -->\cf0 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3       \cf7 \strokec7 body\cf0 \strokec5  \{ \cf4 \strokec4 font-family:\cf0 \strokec5  \cf10 \strokec10 'Helvetica Neue'\cf0 \strokec5 , \cf11 \strokec11 Arial\cf0 \strokec5 , \cf11 \strokec11 sans-serif\cf0 \strokec5 ; \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "root"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf8 \strokec8 "text/babel"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cb3         const \{ useState, useEffect \} = React;\cb1 \
+\cb3         const \{ \cb1 \
+\cb3           BarChart3, TrendingUp, Users, Target, Search, LineChart, \cb1 \
+\cb3           ArrowRight, CheckCircle2, Menu, X, ChevronDown, PieChart, \cb1 \
+\cb3           Smartphone, Store, ShoppingBag \cb1 \
+\cb3         \} = LucideReact;\cb1 \
+\
+\cb3         const TEMPOS_Final_Design = () => \{\cb1 \
+\cb3           const [isMenuOpen, setIsMenuOpen] = useState(false);\cb1 \
+\cb3           const [scrolled, setScrolled] = useState(false);\cb1 \
+\
+\cb3           useEffect(() => \{\cb1 \
+\cb3             const handleScroll = () => \{\cb1 \
+\cb3               setScrolled(window.scrollY > 50);\cb1 \
+\cb3             \};\cb1 \
+\cb3             window.addEventListener('scroll', handleScroll);\cb1 \
+\cb3             return () => window.removeEventListener('scroll', handleScroll);\cb1 \
+\cb3           \}, []);\cb1 \
+\
+\cb3           const toggleMenu = () => setIsMenuOpen(!isMenuOpen);\cb1 \
+\
+\cb3           // --- Components ---\cb1 \
+\
+\cb3           const SectionTitle = (\{ en, jp, color = "text-slate-900" \}) => (\cb1 \
+\cb3             <div className="text-center mb-12 md:mb-16">\cb1 \
+\cb3               <span className="block text-pink-600 font-bold tracking-wider text-sm md:text-base mb-2 font-en">\{en\}</span>\cb1 \
+\cb3               <h2 className=\{`text-2xl md:text-4xl font-bold $\{color\} tracking-tight`\}>\cb1 \
+\cb3                 \{jp\}\cb1 \
+\cb3               </h2>\cb1 \
+\cb3               <div className="w-16 h-1 bg-gradient-to-r from-pink-500 to-purple-600 mx-auto mt-6 rounded-full"></div>\cb1 \
+\cb3             </div>\cb1 \
+\cb3           );\cb1 \
+\
+\cb3           const FeatureCard = (\{ icon: Icon, title, desc, step \}) => (\cb1 \
+\cb3             <div className="relative bg-white rounded-xl p-8 shadow-lg border border-slate-100 hover:shadow-xl transition-all duration-300 group h-full">\cb1 \
+\cb3               <div className="absolute -top-4 -left-4 w-12 h-12 bg-slate-900 text-white rounded-lg flex items-center justify-center font-bold text-xl shadow-md z-10">\cb1 \
+\cb3                 \{step\}\cb1 \
+\cb3               </div>\cb1 \
+\cb3               <div className="mb-6 inline-flex p-3 bg-pink-50 text-pink-600 rounded-lg group-hover:bg-pink-600 group-hover:text-white transition-colors duration-300">\cb1 \
+\cb3                 <Icon size=\{32\} />\cb1 \
+\cb3               </div>\cb1 \
+\cb3               <h3 className="text-xl font-bold text-slate-900 mb-4">\{title\}</h3>\cb1 \
+\cb3               <p className="text-slate-600 leading-relaxed text-sm">\cb1 \
+\cb3                 \{desc\}\cb1 \
+\cb3               </p>\cb1 \
+\cb3             </div>\cb1 \
+\cb3           );\cb1 \
+\
+\cb3           return (\cb1 \
+\cb3             <div className="font-sans text-slate-800 bg-slate-50 overflow-x-hidden selection:bg-pink-200">\cb1 \
+\cb3               \cb1 \
+\cb3               \{/* Header */\}\cb1 \
+\cb3               <header className=\{`fixed w-full z-50 transition-all duration-300 $\{scrolled ? 'bg-white/95 backdrop-blur-md shadow-md py-3' : 'bg-transparent py-5'\}`\}>\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">\cb1 \
+\cb3                   <div className="flex items-center gap-2 cursor-pointer" onClick=\{() => window.scrollTo(\{top: 0, behavior: 'smooth'\})\}>\cb1 \
+\cb3                     \{/* Logo Placeholder */\}\cb1 \
+\cb3                     <div className="w-8 h-8 bg-gradient-to-br from-pink-500 to-purple-700 rounded flex items-center justify-center text-white font-bold">T</div>\cb1 \
+\cb3                     <span className=\{`text-xl font-bold tracking-tight $\{scrolled ? 'text-slate-900' : 'text-white'\}`\}>TEMPOS</span>\cb1 \
+\cb3                   </div>\cb1 \
+\
+\cb3                   <nav className="hidden md:flex items-center gap-8">\cb1 \
+\cb3                     \{['TEMPOS\uc0\u12392 \u12399 ', '\u35299 \u27770 \u12377 \u12427 \u35506 \u38988 ', '4\u12388 \u12398 \u24375 \u12415 ', '\u23566 \u20837 \u23455 \u32318 '].map((item) => (\cb1 \
+\cb3                       <a key=\{item\} href=\{`#$\{item\}`\} className=\{`text-sm font-medium hover:text-pink-500 transition-colors $\{scrolled ? 'text-slate-600' : 'text-slate-200'\}`\}>\cb1 \
+\cb3                         \{item\}\cb1 \
+\cb3                       </a>\cb1 \
+\cb3                     ))\}\cb1 \
+\cb3                   </nav>\cb1 \
+\
+\cb3                   <div className="hidden md:flex items-center gap-4">\cb1 \
+\cb3                     <button className=\{`px-5 py-2.5 text-sm font-bold rounded-full transition-all border $\{scrolled ? 'border-slate-200 text-slate-700 hover:bg-slate-50' : 'border-white/30 text-white hover:bg-white/10'\}`\}>\cb1 \
+\cb3                       \uc0\u36039 \u26009 \u12480 \u12454 \u12531 \u12525 \u12540 \u12489 \cb1 \
+\cb3                     </button>\cb1 \
+\cb3                     <button className="px-5 py-2.5 text-sm font-bold rounded-full bg-pink-600 text-white hover:bg-pink-700 shadow-lg hover:shadow-pink-500/30 transition-all">\cb1 \
+\cb3                       \uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 \cb1 \
+\cb3                     </button>\cb1 \
+\cb3                   </div>\cb1 \
+\
+\cb3                   <button className="md:hidden text-slate-500" onClick=\{toggleMenu\}>\cb1 \
+\cb3                     \{isMenuOpen ? <X /> : <Menu className=\{scrolled ? 'text-slate-900' : 'text-white'\} />\}\cb1 \
+\cb3                   </button>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 \{/* Mobile Menu */\}\cb1 \
+\cb3                 \{isMenuOpen && (\cb1 \
+\cb3                   <div className="absolute top-full left-0 w-full bg-white shadow-xl py-4 px-6 flex flex-col gap-4 md:hidden border-t animate-in slide-in-from-top-5 duration-200">\cb1 \
+\cb3                     \{['TEMPOS\uc0\u12392 \u12399 ', '\u35299 \u27770 \u12377 \u12427 \u35506 \u38988 ', '4\u12388 \u12398 \u24375 \u12415 ', '\u23566 \u20837 \u23455 \u32318 '].map((item) => (\cb1 \
+\cb3                       <a key=\{item\} href=\{`#$\{item\}`\} className="text-slate-700 font-medium py-2 border-b border-slate-100" onClick=\{toggleMenu\}>\cb1 \
+\cb3                         \{item\}\cb1 \
+\cb3                       </a>\cb1 \
+\cb3                     ))\}\cb1 \
+\cb3                     <button className="w-full py-3 bg-slate-100 text-slate-700 font-bold rounded-lg">\uc0\u36039 \u26009 \u12480 \u12454 \u12531 \u12525 \u12540 \u12489 </button>\cb1 \
+\cb3                     <button className="w-full py-3 bg-pink-600 text-white font-bold rounded-lg">\uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 </button>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 )\}\cb1 \
+\cb3               </header>\cb1 \
+\
+\cb3               \{/* FV (Hero Section) */\}\cb1 \
+\cb3               <section className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-slate-900">\cb1 \
+\cb3                 \{/* Background Effects */\}\cb1 \
+\cb3                 <div className="absolute inset-0 overflow-hidden pointer-events-none">\cb1 \
+\cb3                   <div className="absolute -top-[20%] -right-[10%] w-[70vw] h-[70vw] bg-purple-900/30 rounded-full blur-3xl animate-pulse"></div>\cb1 \
+\cb3                   <div className="absolute bottom-[10%] left-[10%] w-[40vw] h-[40vw] bg-pink-900/20 rounded-full blur-3xl"></div>\cb1 \
+\cb3                   \{/* Subtle grid pattern */\}\cb1 \
+\cb3                   <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <div className="container mx-auto px-4 md:px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">\cb1 \
+\cb3                   <div className="text-white space-y-6 md:space-y-8">\cb1 \
+\cb3                     <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 text-xs md:text-sm font-medium backdrop-blur-sm">\cb1 \
+\cb3                       <span className="w-2 h-2 bg-pink-500 rounded-full animate-ping"></span>\cb1 \
+\cb3                       <span className="text-pink-200">POS\uc0\u12487 \u12540 \u12479 \u36899 \u21205 \u22411 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 </span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     \cb1 \
+\cb3                     <h1 className="text-3xl sm:text-4xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight tracking-tight">\cb1 \
+\cb3                       <span className="block w-full">\uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u26045 \u31574 \u12398 </span>\cb1 \
+\cb3                       <span className="block w-full"><span className="text-red-500">\'93\uc0\u35211 \u12360 \u12394 \u12356 \'94</span>\u12434 \u32066 \u12431 \u12425 \u12379 \u12427 </span>\cb1 \
+\cb3                     </h1>\cb1 \
+\cb3                     \cb1 \
+\cb3                     <p className="text-slate-300 text-lg md:text-xl leading-relaxed max-w-xl">\cb1 \
+\cb3                       \uc0\u12300 \u12496 \u12474 \u12387 \u12383 \u12301 \u12384 \u12369 \u12391 \u28288 \u36275 \u12375 \u12390 \u12356 \u12414 \u12379 \u12435 \u12363 \u65311 <br />\cb1 \
+\cb3                       \uc0\u12458 \u12531 \u12521 \u12452 \u12531 \u12398 \u29105 \u37327 \u12434 \u12289 POS\u12487 \u12540 \u12479 \u12392 \u36899 \u21205 \u12373 \u12379 <br className="hidden md:block"/>\cb1 \
+\cb3                       \uc0\u24215 \u33303 \u22770 \u19978 \u12434 \u21205 \u12363 \u12377 \u12300 \u20877 \u29694 \u21487 \u33021 \u12394 \u36039 \u29987 \u12301 \u12395 \u22793 \u12360 \u12427 <br />\cb1 \
+\cb3                       \uc0\u26032 \u12375 \u12356 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 \u12477 \u12522 \u12517 \u12540 \u12471 \u12519 \u12531 \u12290 \cb1 \
+\cb3                     </p>\cb1 \
+\
+\cb3                     <div className="flex flex-col sm:flex-row gap-4 pt-4">\cb1 \
+\cb3                       <button className="px-8 py-4 bg-pink-600 text-white font-bold rounded-lg shadow-lg shadow-pink-600/30 hover:bg-pink-500 transition-all flex items-center justify-center gap-2 group">\cb1 \
+\cb3                         \uc0\u12469 \u12540 \u12499 \u12473 \u36039 \u26009 \u12434 \u12480 \u12454 \u12531 \u12525 \u12540 \u12489 \cb1 \
+\cb3                         <ArrowRight className="group-hover:translate-x-1 transition-transform" />\cb1 \
+\cb3                       </button>\cb1 \
+\cb3                       <button className="px-8 py-4 bg-white text-slate-900 font-bold rounded-lg hover:bg-slate-100 transition-all border border-slate-200">\cb1 \
+\cb3                         \uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 \cb1 \
+\cb3                       </button>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     \cb1 \
+\cb3                     <div className="pt-8 border-t border-white/10 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-400">\cb1 \
+\cb3                       <span className="flex items-center gap-2"><CheckCircle2 size=\{16\} className="text-pink-500" /> \uc0\u21830 \u22287 \u20998 \u26512 \'d7\u12506 \u12523 \u12477 \u12490 \u35373 \u35336 </span>\cb1 \
+\cb3                       <span className="flex items-center gap-2"><CheckCircle2 size=\{16\} className="text-pink-500" /> POS\uc0\u12487 \u12540 \u12479 \u36899 \u21205 \u20998 \u26512 </span>\cb1 \
+\cb3                       <span className="flex items-center gap-2"><CheckCircle2 size=\{16\} className="text-pink-500" /> \uc0\u22770 \u12428 \u12427 \u20181 \u32068 \u12415 \u12398 \u20877 \u29694 </span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                   </div>\cb1 \
+\
+\cb3                   \{/* Abstract Dashboard Visual */\}\cb1 \
+\cb3                   <div className="relative hidden md:block perspective-1000">\cb1 \
+\cb3                     <div className="relative z-10 bg-slate-800/90 backdrop-blur-xl border border-slate-700 rounded-xl p-4 shadow-2xl transform rotate-y-12 hover:rotate-y-0 transition-transform duration-700 ease-out">\cb1 \
+\cb3                       \{/* Mock UI Header */\}\cb1 \
+\cb3                       <div className="flex items-center justify-between mb-6 border-b border-slate-700 pb-4">\cb1 \
+\cb3                         <div className="flex gap-2">\cb1 \
+\cb3                           <div className="w-3 h-3 rounded-full bg-red-500"></div>\cb1 \
+\cb3                           <div className="w-3 h-3 rounded-full bg-yellow-500"></div>\cb1 \
+\cb3                           <div className="w-3 h-3 rounded-full bg-green-500"></div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <div className="text-slate-400 text-xs tracking-widest">TEMPOS Insight</div>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       \{/* Mock Graph Area */\}\cb1 \
+\cb3                       <div className="grid grid-cols-3 gap-4 mb-6">\cb1 \
+\cb3                         <div className="bg-slate-700/50 p-4 rounded-lg">\cb1 \
+\cb3                           <div className="text-slate-400 text-xs mb-1">\uc0\u32207 \u12452 \u12531 \u12503 \u12524 \u12483 \u12471 \u12519 \u12531 </div>\cb1 \
+\cb3                           <div className="text-white text-xl font-bold">12.5M <span className="text-green-400 text-xs ml-1">\uc0\u8593  120%</span></div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <div className="bg-slate-700/50 p-4 rounded-lg">\cb1 \
+\cb3                           <div className="text-slate-400 text-xs mb-1">\uc0\u26469 \u24215 \u35480 \u23566 \u25968 (\u25512 \u35336 )</div>\cb1 \
+\cb3                           <div className="text-white text-xl font-bold">45,200 <span className="text-green-400 text-xs ml-1">\uc0\u8593  215%</span></div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <div className="bg-gradient-to-br from-pink-600 to-purple-600 p-4 rounded-lg shadow-lg relative overflow-hidden">\cb1 \
+\cb3                           <div className="absolute inset-0 bg-white/10 animate-pulse"></div>\cb1 \
+\cb3                           <div className="text-white/80 text-xs mb-1 relative z-10">POS\uc0\u22770 \u19978 \u26152 \u23550 \u27604 </div>\cb1 \
+\cb3                           <div className="text-white text-xl font-bold relative z-10">350%</div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       \{/* Chart Visual (CSS) */\}\cb1 \
+\cb3                       <div className="bg-slate-700/30 rounded-lg p-4 h-48 flex items-end justify-between gap-2 border border-slate-600/50">\cb1 \
+\cb3                          \{[40, 65, 45, 80, 55, 90, 100, 85, 120, 140, 110, 160].map((h, i) => (\cb1 \
+\cb3                            <div key=\{i\} style=\{\{height: `$\{h/1.8\}%`\}\} className=\{`w-full rounded-t-sm transition-all duration-1000 $\{i > 8 ? 'bg-pink-500 animate-pulse' : 'bg-slate-600'\}`\}></div>\cb1 \
+\cb3                          ))\}\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       <div className="mt-2 flex justify-between text-xs text-slate-500 font-mono">\cb1 \
+\cb3                         <span>Campaign Start</span>\cb1 \
+\cb3                         <span>POS Impact</span>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     \cb1 \
+\cb3                     \{/* Floating Cards - Grouped Layout */\}\cb1 \
+\cb3                     <div className="absolute -bottom-12 -left-12 z-20 flex items-end gap-4">\cb1 \
+\cb3                       \cb1 \
+\cb3                       \{/* Card 1: \uc0\u24215 \u38957 POS\u22770 \u19978  */\}\cb1 \
+\cb3                       <div className="bg-white px-4 py-3 rounded-xl shadow-xl animate-bounce border border-pink-100 w-[180px] h-[88px] flex items-center" style=\{\{ animationDuration: '3s', animationDelay: '0s' \}\}>\cb1 \
+\cb3                         <div className="flex items-center gap-3 w-full">\cb1 \
+\cb3                           <div className="bg-pink-100 p-2 rounded-full text-pink-600 shrink-0">\cb1 \
+\cb3                             <TrendingUp size=\{24\} />\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                           <div>\cb1 \
+\cb3                             <p className="text-xs text-slate-500 font-bold whitespace-nowrap">\uc0\u24215 \u38957 POS\u22770 \u19978 </p>\cb1 \
+\cb3                             <p className="text-xl font-bold text-slate-900">350% UP</p>\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                       </div>\cb1 \
+\
+\cb3                       \{/* Card 2: \uc0\u37197 \u33655 \u24215 \u33303  */\}\cb1 \
+\cb3                       <div className="bg-white px-4 py-3 rounded-xl shadow-xl animate-bounce border border-blue-100 w-[180px] h-[88px] flex items-center" style=\{\{ animationDuration: '3s', animationDelay: '0s' \}\}>\cb1 \
+\cb3                         <div className="flex items-center gap-3 w-full">\cb1 \
+\cb3                           <div className="bg-blue-100 p-2 rounded-full text-blue-600 shrink-0">\cb1 \
+\cb3                             <Store size=\{24\} />\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                           <div>\cb1 \
+\cb3                             <p className="text-[10px] text-slate-500 font-bold whitespace-nowrap">\uc0\u37197 \u33655 \u24215 \u33303 \u25968 </p>\cb1 \
+\cb3                             <p className="text-xl font-bold text-slate-900">80% UP</p>\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                       </div>\cb1 \
+\
+\cb3                       \{/* Card 3: \uc0\u24215 \u38957 \u12503 \u12524 \u12476 \u12531 \u12473  */\}\cb1 \
+\cb3                       <div className="bg-white px-4 py-3 rounded-xl shadow-xl animate-bounce border border-green-100 w-[180px] h-[88px] flex items-center" style=\{\{ animationDuration: '3s', animationDelay: '0s' \}\}>\cb1 \
+\cb3                         <div className="flex items-center gap-3 w-full">\cb1 \
+\cb3                           <div className="bg-green-100 p-2 rounded-full text-green-600 shrink-0">\cb1 \
+\cb3                             <ShoppingBag size=\{24\} />\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                           <div>\cb1 \
+\cb3                             <p className="text-[10px] text-slate-500 font-bold whitespace-nowrap">\uc0\u24215 \u38957 \u12503 \u12524 \u12476 \u12531 \u12473 \u24375 \u21270 </p>\cb1 \
+\cb3                             <p className="text-xs font-bold text-slate-900 leading-tight mt-0.5">\uc0\u26842 \u33853 \u12385 \u22238 \u36991 <br/>\u26032 \u35215 \u26842 \u29554 \u24471 </p>\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                       </div>\cb1 \
+\
+\cb3                     </div>\cb1 \
+\
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* Problem Section */\}\cb1 \
+\cb3               <section id="\uc0\u35299 \u27770 \u12377 \u12427 \u35506 \u38988 " className="py-20 md:py-28 bg-slate-50 relative">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6">\cb1 \
+\cb3                   <SectionTitle en="THE CHALLENGE" jp="\uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u26045 \u31574 \u12398 \u12300 3\u12388 \u12398 \u35211 \u12360 \u12394 \u12356 \u12301 " />\cb1 \
+\cb3                   \cb1 \
+\cb3                   <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">\cb1 \
+\cb3                     \{[\cb1 \
+\cb3                       \{\cb1 \
+\cb3                         icon: Smartphone,\cb1 \
+\cb3                         title: "\uc0\u12496 \u12474 \u12387 \u12390 \u12418 \u22770 \u12428 \u12394 \u12356 ",\cb1 \
+\cb3                         subtitle: "\uc0\u25104 \u26524 \u12398 \u20054 \u38626 ",\cb1 \
+\cb3                         desc: "SNS\uc0\u19978 \u12391 \u12399 \u30427 \u12426 \u19978 \u12364 \u12387 \u12390 \u12356 \u12427 \u12398 \u12395 \u12289 \u23455 \u38555 \u12398 \u26469 \u24215 \u12539 \u36092 \u36023 \u12487 \u12540 \u12479 \u12392 \u36899 \u21205 \u12375 \u12390 \u12356 \u12394 \u12356 \u12290 \u26045 \u31574 \u12398 ROI\u12364 \u19981 \u26126 \u30906 \u12290 ",\cb1 \
+\cb3                         bg: "bg-slate-100"\cb1 \
+\cb3                       \},\cb1 \
+\cb3                       \{\cb1 \
+\cb3                         icon: Search,\cb1 \
+\cb3                         title: "\uc0\u21177 \u26524 \u12364 \u35211 \u12360 \u12394 \u12356 ",\cb1 \
+\cb3                         subtitle: "\uc0\u20998 \u26512 \u12398 \u12502 \u12521 \u12483 \u12463 \u12508 \u12483 \u12463 \u12473 \u21270 ",\cb1 \
+\cb3                         desc: "\uc0\u12300 \u12394 \u12435 \u12392 \u12394 \u12367 \u35469 \u30693 \u12399 \u24195 \u12364 \u12387 \u12383 \u12301 \u12391 \u32066 \u12431 \u12387 \u12390 \u12356 \u12414 \u12379 \u12435 \u12363 \u65311 POS\u12487 \u12540 \u12479 \u12392 \u12398 \u32016 \u20184 \u12369 \u12364 \u12394 \u12367 \u12289 \u22770 \u19978 \u36002 \u29486 \u24230 \u12364 \u35388 \u26126 \u12391 \u12365 \u12394 \u12356 \u12290 ",\cb1 \
+\cb3                         bg: "bg-slate-100"\cb1 \
+\cb3                       \},\cb1 \
+\cb3                       \{\cb1 \
+\cb3                         icon: LineChart,\cb1 \
+\cb3                         title: "\uc0\u20877 \u29694 \u12391 \u12365 \u12394 \u12356 ",\cb1 \
+\cb3                         subtitle: "\uc0\u19968 \u36942 \u24615 \u12391 \u32066 \u12431 \u12427 ",\cb1 \
+\cb3                         desc: "\uc0\u25104 \u21151 \u29702 \u30001 \u12364 \u24863 \u35226 \u30340 \u12391 \u26326 \u26151 \u12290 \u25285 \u24403 \u32773 \u12364 \u22793 \u12431 \u12427 \u12392 \u25104 \u26524 \u12364 \u20986 \u12394 \u12356 \u12290 \u12490 \u12524 \u12483 \u12472 \u12364 \u31038 \u20869 \u12395 \u33988 \u31309 \u12373 \u12428 \u12394 \u12356 \u12290 ",\cb1 \
+\cb3                         bg: "bg-slate-100"\cb1 \
+\cb3                       \}\cb1 \
+\cb3                     ].map((item, index) => (\cb1 \
+\cb3                       <div key=\{index\} className="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:-translate-y-2 transition-transform duration-300">\cb1 \
+\cb3                         <div className="w-14 h-14 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 mb-6 mx-auto">\cb1 \
+\cb3                           <item.icon size=\{28\} />\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <div className="text-center mb-4">\cb1 \
+\cb3                           <span className="text-xs font-bold text-pink-600 uppercase tracking-wider bg-pink-50 px-2 py-1 rounded">\{item.subtitle\}</span>\cb1 \
+\cb3                           <h3 className="text-xl font-bold text-slate-900 mt-3">\{item.title\}</h3>\cb1 \
+\cb3                         </div>\cb1 \
+\cb3                         <p className="text-slate-600 text-sm leading-relaxed text-center">\cb1 \
+\cb3                           \{item.desc\}\cb1 \
+\cb3                         </p>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     ))\}\cb1 \
+\cb3                   </div>\cb1 \
+\
+\cb3                   <div className="mt-16 text-center">\cb1 \
+\cb3                     <div className="inline-block p-6 bg-white rounded-xl shadow-xl border-l-4 border-pink-500 max-w-3xl mx-auto">\cb1 \
+\cb3                       <p className="text-lg md:text-xl font-bold text-slate-800">\cb1 \
+\cb3                         TEMPOS\uc0\u12399 \u12289 <br className="md:hidden"/>\cb1 \
+\cb3                         <span className="text-pink-600">\uc0\u12300 \u12394 \u12435 \u12392 \u12394 \u12367 \u21177 \u26524 \u12399 \u12354 \u12427 \u12301 </span>\u12434 \u32066 \u12431 \u12425 \u12379 \u12289 <br/>\cb1 \
+\cb3                         \uc0\u23450 \u37327 \u12539 \u23450 \u24615 \u12398 \u20001 \u38754 \u12363 \u12425 <span className="bg-pink-100 px-2">\u12300 \u22770 \u12428 \u12427 \u20181 \u32068 \u12415 \u12301 </span>\u12434 \u35388 \u26126 \u12375 \u12414 \u12377 \u12290 \cb1 \
+\cb3                       </p>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* Solution / What is TEMPOS */\}\cb1 \
+\cb3               <section id="TEMPOS\uc0\u12392 \u12399 " className="py-20 bg-white border-t border-slate-100">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6">\cb1 \
+\cb3                   <div className="flex flex-col md:flex-row items-center gap-12 md:gap-20">\cb1 \
+\cb3                     <div className="md:w-1/2 relative group">\cb1 \
+\cb3                        <div className="absolute inset-0 bg-gradient-to-br from-pink-200 to-purple-200 rounded-3xl transform rotate-3 opacity-50 group-hover:rotate-6 transition-transform duration-500"></div>\cb1 \
+\cb3                        <div className="relative rounded-3xl shadow-2xl w-full h-80 bg-slate-800 overflow-hidden flex flex-col">\cb1 \
+\cb3                           \{/* Dashboard mockup inside image area */\}\cb1 \
+\cb3                           <div className="h-8 bg-slate-900 flex items-center px-4 gap-2">\cb1 \
+\cb3                             <div className="w-2 h-2 rounded-full bg-red-500"></div>\cb1 \
+\cb3                             <div className="w-2 h-2 rounded-full bg-yellow-500"></div>\cb1 \
+\cb3                             <div className="w-2 h-2 rounded-full bg-green-500"></div>\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                           <div className="flex-1 p-6 grid grid-cols-2 gap-4">\cb1 \
+\cb3                             <div className="col-span-2 h-32 bg-slate-700/50 rounded-lg flex items-end p-2 gap-1">\cb1 \
+\cb3                                \{[...Array(20)].map((_,i) => <div key=\{i\} className="flex-1 bg-pink-500/80 rounded-t" style=\{\{height: `$\{Math.random()*100\}%`\}\}></div>)\}\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                             <div className="h-20 bg-slate-700/50 rounded-lg p-2">\cb1 \
+\cb3                                <div className="w-8 h-8 rounded bg-slate-600 mb-2"></div>\cb1 \
+\cb3                                <div className="w-16 h-2 bg-slate-600 rounded"></div>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                             <div className="h-20 bg-slate-700/50 rounded-lg p-2">\cb1 \
+\cb3                                <div className="w-8 h-8 rounded bg-slate-600 mb-2"></div>\cb1 \
+\cb3                                <div className="w-16 h-2 bg-slate-600 rounded"></div>\cb1 \
+\cb3                             </div>\cb1 \
+\cb3                           </div>\cb1 \
+\cb3                        </div>\cb1 \
+\cb3                        <div className="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl max-w-xs border border-slate-100">\cb1 \
+\cb3                          <div className="flex items-center gap-3 mb-2">\cb1 \
+\cb3                            <div className="bg-pink-100 p-2 rounded text-pink-600"><Store size=\{20\}/></div>\cb1 \
+\cb3                            <span className="font-bold text-slate-800">\uc0\u24215 \u38957 POS\u36899 \u21205 </span>\cb1 \
+\cb3                          </div>\cb1 \
+\cb3                          <p className="text-xs text-slate-500">\cb1 \
+\cb3                            \uc0\u12458 \u12531 \u12521 \u12452 \u12531 \u12398 \u26045 \u31574 \u12487 \u12540 \u12479 \u12434 \u12458 \u12501 \u12521 \u12452 \u12531 \u12398 \u36092 \u36023 \u12487 \u12540 \u12479 \u12392 \u12522 \u12450 \u12523 \u12479 \u12452 \u12512 \u12391 \u32113 \u21512 \u20998 \u26512 \cb1 \
+\cb3                          </p>\cb1 \
+\cb3                        </div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <div className="md:w-1/2">\cb1 \
+\cb3                       \{/* \uc0\u20462 \u27491 : \u24847 \u22259 \u30340 \u12394 \u25913 \u34892 \u12434 \u25407 \u20837  */\}\cb1 \
+\cb3                       <SectionTitle en="WHAT IS TEMPOS" jp=\{<>\uc0\u24215 \u33303 \u22770 \u19978 \u12434 \u21205 \u12363 \u12377 \u12289 <br />POS\u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 </>\} />\cb1 \
+\cb3                       <p className="text-lg text-slate-700 mb-6 leading-relaxed">\cb1 \
+\cb3                         TEMPOS\uc0\u12399 \u12289 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12398 \u24433 \u38911 \u21147 \u12434 \u12300 \u12496 \u12474 \u12301 \u12391 \u12399 \u12394 \u12367 \u12300 \u22770 \u19978 \u12301 \u12395 \u22793 \u25563 \u12377 \u12427 \u12289 <span className="font-bold text-slate-900 border-b-2 border-pink-400">POS\u31292 \u20685 \u29305 \u21270 \u22411 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 </span>\u12391 \u12377 \u12290 \cb1 \
+\cb3                       </p>\cb1 \
+\cb3                       <p className="text-slate-600 mb-8 leading-relaxed">\cb1 \
+\cb3                         \uc0\u12371 \u12428 \u12414 \u12391 \u12398 \u12300 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12395 \u25237 \u31295 \u12375 \u12390 \u12418 \u12425 \u12358 \u12384 \u12369 \u12301 \u12398 \u26045 \u31574 \u12392 \u12399 \u30064 \u12394 \u12426 \u12289 \cb1 \
+\cb3                         \uc0\u21830 \u22287 \u12487 \u12540 \u12479 \'d7\u12506 \u12523 \u12477 \u12490 \u31934 \u24230 \u12391 \'93\u22770 \u12428 \u12427 \u26465 \u20214 \'94\u12434 \u29305 \u23450 \u12290 \u12300 \u12393 \u12358 \u12496 \u12474 \u12425 \u12379 \u12427 \u12363 \u12301 \u12391 \u12399 \u12394 \u12367 \u12300 \u12393 \u12358 POS\u12434 \u21205 \u12363 \u12377 \u12363 \u12301 \u12363 \u12425 \u36870 \u31639 \u12375 \u12390 \u26045 \u31574 \u12434 \u35373 \u35336 \u12375 \u12414 \u12377 \u12290 \cb1 \
+\cb3                       </p>\cb1 \
+\cb3                       <ul className="space-y-4">\cb1 \
+\cb3                         \{[\cb1 \
+\cb3                           "\uc0\u21830 \u22287 \u12398 \u36092 \u36023 \u29305 \u24615 \u12414 \u12391 \u35299 \u26512 \u12377 \u12427 \'93\u12487 \u12540 \u12479 \u36215 \u28857 \'94\u12398 \u35373 \u35336 ",\cb1 \
+\cb3                           "\uc0\u25237 \u31295 \u12398 \u12450 \u12452 \u12487 \u12450 \u12391 \u12399 \u12394 \u12367 \'93\u22770 \u19978 \u12364 \u21205 \u12367 \u20181 \u32068 \u12415 \'94\u12434 \u23455 \u35013 ",\cb1 \
+\cb3                           "\uc0\u25913 \u21892 \u12487 \u12540 \u12479 \u12364 \u33988 \u31309 \u12375 \u12289 \u26045 \u31574 \u12398 \u20877 \u29694 \u24615 \u12364 \u21521 \u19978 "\cb1 \
+\cb3                         ].map((item, i) => (\cb1 \
+\cb3                           <li key=\{i\} className="flex items-center gap-3 bg-slate-50 p-3 rounded-lg border border-slate-100">\cb1 \
+\cb3                             <CheckCircle2 className="text-pink-600 flex-shrink-0" size=\{20\} />\cb1 \
+\cb3                             <span className="font-bold text-slate-800">\{item\}</span>\cb1 \
+\cb3                           </li>\cb1 \
+\cb3                         ))\}\cb1 \
+\cb3                       </ul>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* 4 Strengths (Process) */\}\cb1 \
+\cb3               <section id="4\uc0\u12388 \u12398 \u24375 \u12415 " className="py-20 md:py-28 bg-slate-900 text-white relative overflow-hidden">\cb1 \
+\cb3                 \{/* BG Elements */\}\cb1 \
+\cb3                 <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">\cb1 \
+\cb3                   <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-pink-600 rounded-full blur-[100px]"></div>\cb1 \
+\cb3                   <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-600 rounded-full blur-[100px]"></div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <div className="container mx-auto px-4 md:px-6 relative z-10">\cb1 \
+\cb3                   <SectionTitle en="OUR STRENGTHS" jp="\uc0\u22770 \u19978 \u12434 \u20877 \u29694 \u12377 \u12427 \u12300 4\u12388 \u12398 \u35373 \u35336 \u36600 \u12301 " color="text-white" />\cb1 \
+\cb3                   \cb1 \
+\cb3                   <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">\cb1 \
+\cb3                     <FeatureCard \cb1 \
+\cb3                       step="01"\cb1 \
+\cb3                       icon=\{PieChart\}\cb1 \
+\cb3                       title="\uc0\u25126 \u30053 \u35373 \u35336 "\cb1 \
+\cb3                       desc="\uc0\u21830 \u22287 \u12487 \u12540 \u12479 \u20998 \u26512 \u12395 \u22522 \u12389 \u12365 \u12289 \u22770 \u19978 \u12452 \u12531 \u12497 \u12463 \u12488 \u12363 \u12425 \u36870 \u31639 \u12375 \u12383 KPI\u12434 \u35373 \u23450 \u12290 \u12479 \u12540 \u12466 \u12483 \u12488 \u23566 \u32218 \u12398 \u20206 \u35500 \u12434 \u27083 \u31689 \u12375 \u12414 \u12377 \u12290 "\cb1 \
+\cb3                     />\cb1 \
+\cb3                     <FeatureCard \cb1 \
+\cb3                       step="02"\cb1 \
+\cb3                       icon=\{Users\}\cb1 \
+\cb3                       title="\uc0\u12463 \u12522 \u12456 \u12452 \u12486 \u12451 \u12502 \u35373 \u35336 "\cb1 \
+\cb3                       desc="\uc0\u21336 \u12394 \u12427 PR\u25237 \u31295 \u12391 \u12399 \u12394 \u12367 \u12289 \u26469 \u24215 \u23566 \u32218 \u12434 \u24375 \u21270 \u12375 \u12383 \u35380 \u27714 \u12434 \u35373 \u35336 \u12290 \u24215 \u33303 \u23646 \u24615 \u12395 \u26368 \u36969 \u12394 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12434 \u36984 \u23450 \u12375 \u12414 \u12377 \u12290 "\cb1 \
+\cb3                     />\cb1 \
+\cb3                     <FeatureCard \cb1 \
+\cb3                       step="03"\cb1 \
+\cb3                       icon=\{Target\}\cb1 \
+\cb3                       title="\uc0\u24195 \u21578 \u37197 \u20449 \u35373 \u35336 "\cb1 \
+\cb3                       desc="\uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u25237 \u31295 \u12398 \u20108 \u27425 \u21033 \u29992 \u24195 \u21578 \u12434 \u23455 \u26045 \u12290 \u21830 \u22287 \'d7\u12479 \u12540 \u12466 \u12486 \u12451 \u12531 \u12464 \u12391 \u31934 \u24230 \u12398 \u39640 \u12356 \u26469 \u24215 \u35480 \u23566 \u12434 \u34892 \u12356 \u12414 \u12377 \u12290 "\cb1 \
+\cb3                     />\cb1 \
+\cb3                     <FeatureCard \cb1 \
+\cb3                       step="04"\cb1 \
+\cb3                       icon=\{TrendingUp\}\cb1 \
+\cb3                       title="\uc0\u21177 \u26524 \u20998 \u26512 "\cb1 \
+\cb3                       desc="POS\uc0\u12487 \u12540 \u12479 \u12392 \u36899 \u21205 \u12375 \u12289 \u25237 \u31295 \u21029 \u12539 \u24195 \u21578 \u21029 \u12398 \u22770 \u19978 \u23492 \u19982 \u12434 \u21487 \u35222 \u21270 \u12290 \u27425 \u22238 \u26045 \u31574 \u12398 \u25913 \u21892 \u12514 \u12487 \u12523 \u12434 \u27083 \u31689 \u12375 \u12414 \u12377 \u12290 "\cb1 \
+\cb3                     />\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                   \cb1 \
+\cb3                   \{/* Process Flow Visual */\}\cb1 \
+\cb3                   <div className="mt-16 pt-16 border-t border-white/10">\cb1 \
+\cb3                      <div className="flex flex-col md:flex-row items-center justify-center gap-4 text-center text-sm md:text-base font-bold text-slate-300">\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 hover:border-pink-500 transition-colors cursor-default">\uc0\u21830 \u22287 \u12487 \u12540 \u12479 \u20998 \u26512 </div>\cb1 \
+\cb3                        <ArrowRight className="hidden md:block text-pink-500 animate-pulse" />\cb1 \
+\cb3                        <ChevronDown className="md:hidden text-pink-500" />\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 hover:border-pink-500 transition-colors cursor-default">\uc0\u20206 \u35500 \u12514 \u12487 \u12523 \u27083 \u31689 </div>\cb1 \
+\cb3                        <ArrowRight className="hidden md:block text-pink-500 animate-pulse" />\cb1 \
+\cb3                        <ChevronDown className="md:hidden text-pink-500" />\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 hover:border-pink-500 transition-colors cursor-default">\uc0\u25237 \u31295 \u65286 \u24195 \u21578 \u25313 \u25955 </div>\cb1 \
+\cb3                        <ArrowRight className="hidden md:block text-pink-500 animate-pulse" />\cb1 \
+\cb3                        <ChevronDown className="md:hidden text-pink-500" />\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 hover:border-pink-500 transition-colors cursor-default">POS\uc0\u36899 \u21205 \u20998 \u26512 </div>\cb1 \
+\cb3                        <ArrowRight className="hidden md:block text-pink-500 animate-pulse" />\cb1 \
+\cb3                        <ChevronDown className="md:hidden text-pink-500" />\cb1 \
+\cb3                        <div className="px-6 py-3 bg-gradient-to-r from-pink-600 to-purple-600 text-white rounded-full shadow-lg shadow-pink-600/50 hover:shadow-pink-600/80 transition-shadow cursor-default">\uc0\u22770 \u19978 \u25913 \u21892 \u12514 \u12487 \u12523 </div>\cb1 \
+\cb3                      </div>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* Comparison (Before/After) */\}\cb1 \
+\cb3               <section className="py-20 bg-slate-50">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6">\cb1 \
+\cb3                    <div className="max-w-5xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row">\cb1 \
+\cb3                      \{/* Before */\}\cb1 \
+\cb3                      <div className="md:w-1/2 bg-slate-200 p-10 md:p-16 relative overflow-hidden group border-b md:border-b-0 md:border-r border-slate-300">\cb1 \
+\cb3                        <div className="relative z-10">\cb1 \
+\cb3                          <h3 className="text-2xl font-bold text-slate-500 mb-8">Before</h3>\cb1 \
+\cb3                          <ul className="space-y-6">\cb1 \
+\cb3                            <li className="flex items-start gap-3 opacity-70">\cb1 \
+\cb3                              <X className="text-slate-500 mt-1 flex-shrink-0" />\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-slate-600">SNS\uc0\u12391 \u30427 \u12426 \u19978 \u12364 \u12427 \u12384 \u12369 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-500">\uc0\u12356 \u12356 \u12397 \u25968 \u12399 \u22810 \u12356 \u12364 \u12289 \u22770 \u19978 \u12395 \u32331 \u12364 \u12425 \u12394 \u12356 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                            <li className="flex items-start gap-3 opacity-70">\cb1 \
+\cb3                              <X className="text-slate-500 mt-1 flex-shrink-0" />\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-slate-600">\uc0\u26045 \u31574 \u12398 \u33391 \u12375 \u24746 \u12375 \u19981 \u26126 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-500">\uc0\u12393 \u12398 \u25237 \u31295 \u12364 \u36092 \u36023 \u12395 \u21177 \u12356 \u12383 \u12363 \u20998 \u12363 \u12425 \u12394 \u12356 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                            <li className="flex items-start gap-3 opacity-70">\cb1 \
+\cb3                              <X className="text-slate-500 mt-1 flex-shrink-0" />\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-slate-600">\uc0\u27425 \u12395 \u20309 \u12434 \u12377 \u12428 \u12400 \u12356 \u12356 \u12363 \u19981 \u26126 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-500">\uc0\u25913 \u21892 \u12398 PDCA\u12364 \u22238 \u12379 \u12394 \u12356 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                          </ul>\cb1 \
+\cb3                        </div>\cb1 \
+\cb3                      </div>\cb1 \
+\cb3                      \cb1 \
+\cb3                      \{/* After */\}\cb1 \
+\cb3                      <div className="md:w-1/2 bg-slate-900 p-10 md:p-16 relative overflow-hidden">\cb1 \
+\cb3                         \{/* BG Effect */\}\cb1 \
+\cb3                         <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full opacity-20 blur-3xl"></div>\cb1 \
+\cb3                         \cb1 \
+\cb3                         <div className="relative z-10">\cb1 \
+\cb3                          <h3 className="text-2xl font-bold text-white mb-8 flex items-center gap-3">\cb1 \
+\cb3                            After\cb1 \
+\cb3                            <span className="text-xs bg-pink-600 text-white px-2 py-1 rounded">TEMPOS</span>\cb1 \
+\cb3                          </h3>\cb1 \
+\cb3                          <ul className="space-y-8">\cb1 \
+\cb3                            <li className="flex items-start gap-3">\cb1 \
+\cb3                              <div className="bg-pink-600 rounded-full p-1 mt-1 flex-shrink-0"><CheckCircle2 className="text-white" size=\{16\} /></div>\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-white text-xl">POS\uc0\u25913 \u21892 \u12398 \u23455 \u32318 \u20516 \u12364 \u20986 \u12427 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-400 mt-1">\uc0\u22770 \u19978 \u36002 \u29486 \u24230 \u12364 \u26126 \u30906 \u12395 \u12394 \u12426 \u12289 \u25237 \u36039 \u21028 \u26029 \u12364 \u12391 \u12365 \u12427 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                            <li className="flex items-start gap-3">\cb1 \
+\cb3                              <div className="bg-pink-600 rounded-full p-1 mt-1 flex-shrink-0"><CheckCircle2 className="text-white" size=\{16\} /></div>\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-white text-xl">\uc0\u21213 \u12385 \u12497 \u12479 \u12540 \u12531 \u12364 \u33988 \u31309 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-400 mt-1">\uc0\u25104 \u21151 \u12398 \u27861 \u21063 \u21270 \u12395 \u12424 \u12426 \u12289 \u20877 \u29694 \u24615 \u12364 \u21521 \u19978 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                            <li className="flex items-start gap-3">\cb1 \
+\cb3                              <div className="bg-pink-600 rounded-full p-1 mt-1 flex-shrink-0"><CheckCircle2 className="text-white" size=\{16\} /></div>\cb1 \
+\cb3                              <div>\cb1 \
+\cb3                                <p className="font-bold text-white text-xl">\uc0\u26045 \u31574 \u12364 \u12300 \u36039 \u29987 \u12301 \u12395 \u12394 \u12427 </p>\cb1 \
+\cb3                                <p className="text-sm text-slate-400 mt-1">\uc0\u12487 \u12540 \u12479 \u12364 \u28316 \u12414 \u12427 \u12411 \u12393 \u12289 \u31934 \u24230 \u12364 \u39640 \u12414 \u12427 </p>\cb1 \
+\cb3                              </div>\cb1 \
+\cb3                            </li>\cb1 \
+\cb3                          </ul>\cb1 \
+\cb3                        </div>\cb1 \
+\cb3                      </div>\cb1 \
+\cb3                    </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* Case Studies (Results) */\}\cb1 \
+\cb3               <section id="\uc0\u23566 \u20837 \u23455 \u32318 " className="py-20 md:py-28 bg-white">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6">\cb1 \
+\cb3                   <SectionTitle en="CASE STUDY" jp="\uc0\u23566 \u20837 \u23455 \u32318 \u12539 \u21177 \u26524 " />\cb1 \
+\
+\cb3                   <div className="grid md:grid-cols-3 gap-8">\cb1 \
+\cb3                     \{/* Case 1 */\}\cb1 \
+\cb3                     <div className="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl transition-all group hover:-translate-y-2">\cb1 \
+\cb3                       <div className="text-sm text-slate-500 mb-2 font-bold">D2C\uc0\u12504 \u12450 \u12465 \u12450 \u12502 \u12521 \u12531 \u12489 </div>\cb1 \
+\cb3                       <h3 className="font-bold text-lg mb-6 h-16 text-slate-800">\uc0\u21830 \u22287 \u20998 \u26512 \u12363 \u12425 \u20225 \u30011 \u35373 \u35336 \u12375 <br/>POS\u12434 \u22823 \u24133 \u25913 \u21892 </h3>\cb1 \
+\cb3                       <div className="bg-white rounded-xl p-6 shadow-inner text-center group-hover:scale-105 transition-transform duration-300 border border-slate-100">\cb1 \
+\cb3                         <div className="text-sm text-slate-500 mb-1">POS\uc0\u22770 \u19978 </div>\cb1 \
+\cb3                         <div className="text-5xl font-bold text-pink-600 font-en tracking-tight">350<span className="text-2xl">%</span></div>\cb1 \
+\cb3                         <div className="text-sm font-bold text-slate-700 mt-1">UP</div>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       <div className="mt-6 text-sm text-slate-600 leading-relaxed">\cb1 \
+\cb3                         \uc0\u21830 \u22287 \u12487 \u12540 \u12479 \u12434 \u20803 \u12395 \u12289 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u36984 \u23450 \u12363 \u12425 \u35211 \u30452 \u12375 \u12290 \u12479 \u12540 \u12466 \u12483 \u12488 \u12395 \u28145 \u12367 \u21050 \u12373 \u12427 \u35380 \u27714 \u12391 \u22770 \u19978 \u12364 \u24613 \u22679 \u12290 \cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     \{/* Case 2 */\}\cb1 \
+\cb3                     <div className="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl transition-all group hover:-translate-y-2">\cb1 \
+\cb3                       <div className="text-sm text-slate-500 mb-2 font-bold">\uc0\u12467 \u12531 \u12499 \u12491 \u12467 \u12473 \u12513 \u12502 \u12521 \u12531 \u12489 </div>\cb1 \
+\cb3                       <h3 className="font-bold text-lg mb-6 h-16 text-slate-800">\uc0\u21608 \u36794 \u12479 \u12540 \u12466 \u12486 \u12451 \u12531 \u12464 \u24195 \u21578 \u12391 <br/>\u26469 \u24215 \u35480 \u23566 \u12434 \u24375 \u21270 </h3>\cb1 \
+\cb3                       <div className="bg-white rounded-xl p-6 shadow-inner text-center group-hover:scale-105 transition-transform duration-300 border border-slate-100">\cb1 \
+\cb3                         <div className="text-sm text-slate-500 mb-1">POS\uc0\u22770 \u19978 </div>\cb1 \
+\cb3                         <div className="text-5xl font-bold text-pink-600 font-en tracking-tight">200<span className="text-2xl">%</span></div>\cb1 \
+\cb3                         <div className="text-sm font-bold text-slate-700 mt-1">UP</div>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       <div className="mt-6 text-sm text-slate-600 leading-relaxed">\cb1 \
+\cb3                         \uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u25237 \u31295 \u12434 \u20998 \u26512 \u12375 \u12289 \u21177 \u26524 \u12398 \u39640 \u12356 \u12463 \u12522 \u12456 \u12452 \u12486 \u12451 \u12502 \u12434 \u29305 \u23450 \u12290 \u24215 \u33303 \u21608 \u36794 \u12456 \u12522 \u12450 \u12408 \u12398 \u38598 \u20013 \u37197 \u20449 \u12434 \u23455 \u26045 \u12290 \cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     </div>\cb1 \
+\
+\cb3                     \{/* Case 3 */\}\cb1 \
+\cb3                     <div className="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl transition-all group hover:-translate-y-2">\cb1 \
+\cb3                       <div className="text-sm text-slate-500 mb-2 font-bold">\uc0\u12489 \u12521 \u12483 \u12464 \u12473 \u12488 \u12450 \u23637 \u38283 \u12473 \u12461 \u12531 \u12465 \u12450 </div>\cb1 \
+\cb3                       <h3 className="font-bold text-lg mb-6 h-16 text-slate-800">\uc0\u25237 \u31295 \'d7\u24195 \u21578 \u12398 \u20108 \u27425 \u21033 \u29992 \u12391 <br/>\u21177 \u29575 \u30340 \u12394 \u25313 \u25955 </h3>\cb1 \
+\cb3                       <div className="bg-white rounded-xl p-6 shadow-inner text-center group-hover:scale-105 transition-transform duration-300 border border-slate-100">\cb1 \
+\cb3                         <div className="text-sm text-slate-500 mb-1">POS\uc0\u22770 \u19978 </div>\cb1 \
+\cb3                         <div className="text-5xl font-bold text-pink-600 font-en tracking-tight">150<span className="text-2xl">%</span></div>\cb1 \
+\cb3                         <div className="text-sm font-bold text-slate-700 mt-1">UP</div>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                       <div className="mt-6 text-sm text-slate-600 leading-relaxed">\cb1 \
+\cb3                         \uc0\u36074 \u12398 \u39640 \u12356 UGC\u12434 \u24195 \u21578 \u32032 \u26448 \u12392 \u12375 \u12390 \u20108 \u27425 \u21033 \u29992 \u12290 CPA\u12434 \u25233 \u12360 \u12394 \u12364 \u12425 \u12289 \u12479 \u12540 \u12466 \u12483 \u12488 \u23652 \u12408 \u12398 \u35469 \u30693 \u25313 \u22823 \u12392 \u36092 \u36023 \u12434 \u23455 \u29694 \u12290 \cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                   \cb1 \
+\cb3                   \{/* Target Users */\}\cb1 \
+\cb3                   <div className="mt-20 bg-slate-900 rounded-2xl p-10 text-center text-white shadow-2xl">\cb1 \
+\cb3                      <h3 className="text-xl font-bold mb-8">\uc0\u12371 \u12398 \u12424 \u12358 \u12394 \u20225 \u26989 \u27096 \u12395 \u26368 \u36969 \u12391 \u12377 </h3>\cb1 \
+\cb3                      <div className="flex flex-wrap justify-center gap-4 md:gap-8">\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 flex items-center gap-2">\cb1 \
+\cb3                           <Store size=\{16\} className="text-pink-500" />\cb1 \
+\cb3                           \uc0\u12467 \u12473 \u12513 \u12539 \u12473 \u12461 \u12531 \u12465 \u12450 \u12539 \u12504 \u12450 \u12465 \u12450 \u12502 \u12521 \u12531 \u12489 \cb1 \
+\cb3                        </div>\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 flex items-center gap-2">\cb1 \
+\cb3                           <Store size=\{16\} className="text-pink-500" />\cb1 \
+\cb3                           \uc0\u39135 \u21697 \u12539 \u39154 \u26009 \u12513 \u12540 \u12459 \u12540 \cb1 \
+\cb3                        </div>\cb1 \
+\cb3                        <div className="px-6 py-3 bg-slate-800 rounded-full border border-slate-700 flex items-center gap-2">\cb1 \
+\cb3                           <Users size=\{16\} className="text-pink-500" />\cb1 \
+\cb3                           \uc0\u24195 \u21578 \u20195 \u29702 \u24215 \u12539 \u36009 \u20419 \u20250 \u31038 \cb1 \
+\cb3                        </div>\cb1 \
+\cb3                      </div>\cb1 \
+\cb3                      <p className="mt-8 text-slate-400 max-w-2xl mx-auto">\cb1 \
+\cb3                        \uc0\u24215 \u38957 \u36215 \u28857 \u12391 \u25104 \u26524 \u12434 \u27714 \u12417 \u12427 \u12502 \u12521 \u12531 \u12489 \u12395 \u21521 \u12369 \u12383 \u12289 \u30906 \u12363 \u12394 \u12300 \u22770 \u12428 \u12427 \u20181 \u32068 \u12415 \u12301 \u12434 \u27083 \u31689 \u12375 \u12414 \u12377 \u12290 \cb1 \
+\cb3                      </p>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* FAQ Section */\}\cb1 \
+\cb3               <section className="py-20 bg-slate-50 border-t border-slate-200">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6 max-w-4xl">\cb1 \
+\cb3                   <SectionTitle en="Q&A" jp="\uc0\u12424 \u12367 \u12354 \u12427 \u36074 \u21839 " />\cb1 \
+\cb3                   <div className="space-y-4">\cb1 \
+\cb3                     \{[\cb1 \
+\cb3                       \{ q: "\uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12399 \u12393 \u12398 \u12424 \u12358 \u12395 \u36984 \u23450 \u12375 \u12414 \u12377 \u12363 \u65311 ", a: "\u21830 \u22287 \u12487 \u12540 \u12479 \u12392 \u12479 \u12540 \u12466 \u12483 \u12488 \u23646 \u24615 \u12434 \u20998 \u26512 \u12375 \u12289 \u36020 \u31038 \u21830 \u21697 \u12398 \u36092 \u36023 \u23652 \u12395 \u26368 \u12418 \u24433 \u38911 \u21147 \u12398 \u12354 \u12427 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12434 \u12487 \u12540 \u12479 \u12395 \u22522 \u12389 \u12356 \u12390 \u36984 \u23450 \u12375 \u12414 \u12377 \u12290 " \},\cb1 \
+\cb3                       \{ q: "\uc0\u24215 \u33303 \u12487 \u12540 \u12479 \u12364 \u12394 \u12367 \u12390 \u12418 \u20998 \u26512 \u12391 \u12365 \u12414 \u12377 \u12363 \u65311 ", a: "\u12399 \u12356 \u12289 \u21487 \u33021 \u12391 \u12377 \u12290 \u24330 \u31038 \u20445 \u26377 \u12398 \u12487 \u12540 \u12479 \u12505 \u12540 \u12473 \u12420 \u25512 \u35336 \u12514 \u12487 \u12523 \u12434 \u27963 \u29992 \u12375 \u12289 \u26368 \u36969 \u12394 \u20998 \u26512 \u25163 \u27861 \u12434 \u12372 \u25552 \u26696 \u12373 \u12379 \u12390 \u12356 \u12383 \u12384 \u12365 \u12414 \u12377 \u12290 " \},\cb1 \
+\cb3                       \{ q: "\uc0\u23569 \u20104 \u31639 \u12391 \u12418 \u21487 \u33021 \u12391 \u12377 \u12363 \u65311 ", a: "\u20104 \u31639 \u12395 \u24540 \u12376 \u12383 \u12503 \u12521 \u12531 \u12491 \u12531 \u12464 \u12364 \u21487 \u33021 \u12391 \u12377 \u12290 \u12414 \u12378 \u12399 \u29305 \u23450 \u12398 \u12456 \u12522 \u12450 \u12420 \u24215 \u33303 \u12395 \u32094 \u12387 \u12390 \u12486 \u12473 \u12488 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 \u12434 \u34892 \u12356 \u12289 \u25104 \u26524 \u12434 \u30906 \u35469 \u12375 \u12390 \u12363 \u12425 \u25313 \u22823 \u12377 \u12427 \u12371 \u12392 \u12418 \u25512 \u22888 \u12375 \u12390 \u12356 \u12414 \u12377 \u12290 " \},\cb1 \
+\cb3                       \{ q: "\uc0\u12393 \u12398 \u12367 \u12425 \u12356 \u12391 \u21177 \u26524 \u12364 \u20986 \u12414 \u12377 \u12363 \u65311 ", a: "\u26045 \u31574 \u20869 \u23481 \u12395 \u12424 \u12426 \u12414 \u12377 \u12364 \u12289 \u24195 \u21578 \u37197 \u20449 \u38283 \u22987 \u24460 1\u12534 \u26376 \u31243 \u24230 \u12391 POS\u12487 \u12540 \u12479 \u12408 \u12398 \u22793 \u21205 \u12364 \u35211 \u12425 \u12428 \u12427 \u12465 \u12540 \u12473 \u12364 \u22810 \u12356 \u12391 \u12377 \u12290 PDCA\u12434 \u22238 \u12377 \u12371 \u12392 \u12391 \u21177 \u26524 \u12399 \u28472 \u22679 \u12375 \u12414 \u12377 \u12290 " \}\cb1 \
+\cb3                     ].map((item, i) => (\cb1 \
+\cb3                       <div key=\{i\} className="bg-white rounded-xl p-6 shadow-sm border border-slate-100 hover:border-pink-200 transition-colors">\cb1 \
+\cb3                         <h4 className="font-bold text-slate-800 flex gap-4 items-start">\cb1 \
+\cb3                           <span className="text-pink-600 font-en font-bold text-lg">Q.</span>\cb1 \
+\cb3                           <span className="mt-1">\{item.q\}</span>\cb1 \
+\cb3                         </h4>\cb1 \
+\cb3                         <p className="mt-3 pl-9 text-slate-600 text-sm leading-relaxed">\cb1 \
+\cb3                           \{item.a\}\cb1 \
+\cb3                         </p>\cb1 \
+\cb3                       </div>\cb1 \
+\cb3                     ))\}\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* CTA Section */\}\cb1 \
+\cb3               <section className="py-20 bg-gradient-to-br from-pink-600 to-purple-700 text-white relative overflow-hidden">\cb1 \
+\cb3                 \{/* Texture */\}\cb1 \
+\cb3                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff12_1px,transparent_1px),linear-gradient(to_bottom,#ffffff12_1px,transparent_1px)] bg-[size:24px_24px]"></div>\cb1 \
+\cb3                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">\cb1 \
+\cb3                    <div className="absolute -top-24 -right-24 w-64 h-64 bg-white opacity-10 rounded-full blur-3xl"></div>\cb1 \
+\cb3                    <div className="absolute bottom-0 left-0 w-96 h-96 bg-black opacity-20 rounded-full blur-3xl"></div>\cb1 \
+\cb3                 </div>\cb1 \
+\
+\cb3                 <div className="container mx-auto px-4 md:px-6 text-center relative z-10">\cb1 \
+\cb3                   <h2 className="text-3xl md:text-4xl font-bold mb-6 leading-snug">\cb1 \
+\cb3                     \uc0\u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u26045 \u31574 \u12434 <br/>\cb1 \
+\cb3                     \uc0\u12300 \u20877 \u29694 \u12391 \u12365 \u12427 \u36039 \u29987 \u12301 \u12395 \u22793 \u12360 \u12414 \u12379 \u12435 \u12363 \u65311 \cb1 \
+\cb3                   </h2>\cb1 \
+\cb3                   <p className="text-pink-100 mb-10 max-w-2xl mx-auto text-lg">\cb1 \
+\cb3                     \uc0\u12414 \u12378 \u12399 \u36020 \u31038 \u12398 \u35506 \u38988 \u12434 \u12362 \u32862 \u12363 \u12379 \u12367 \u12384 \u12373 \u12356 \u12290 <br/>\cb1 \
+\cb3                     \uc0\u21830 \u22287 \u12487 \u12540 \u12479 \u20998 \u26512 \u12398 \u12487 \u12514 \u12420 \u12289 \u35443 \u32048 \u12394 \u20107 \u20363 \u38598 \u12434 \u12372 \u26696 \u20869 \u12356 \u12383 \u12375 \u12414 \u12377 \u12290 \cb1 \
+\cb3                   </p>\cb1 \
+\cb3                   \cb1 \
+\cb3                   <div className="flex flex-col sm:flex-row justify-center gap-6">\cb1 \
+\cb3                     <button className="px-10 py-5 bg-white text-pink-700 font-bold rounded-full shadow-2xl hover:bg-pink-50 transition-all transform hover:-translate-y-1 text-lg flex items-center justify-center gap-2 group">\cb1 \
+\cb3                       <Search size=\{20\} className="group-hover:scale-110 transition-transform" />\cb1 \
+\cb3                       \uc0\u36039 \u26009 \u12434 \u12480 \u12454 \u12531 \u12525 \u12540 \u12489 \cb1 \
+\cb3                     </button>\cb1 \
+\cb3                     <button className="px-10 py-5 bg-transparent border-2 border-white text-white font-bold rounded-full hover:bg-white/10 transition-all transform hover:-translate-y-1 text-lg">\cb1 \
+\cb3                       \uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 \u12539 \u12372 \u30456 \u35527 \cb1 \
+\cb3                     </button>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </section>\cb1 \
+\
+\cb3               \{/* Footer */\}\cb1 \
+\cb3               <footer className="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6 grid md:grid-cols-4 gap-8">\cb1 \
+\cb3                   <div className="col-span-2">\cb1 \
+\cb3                     <div className="flex items-center gap-2 mb-4 text-white">\cb1 \
+\cb3                       <div className="w-6 h-6 bg-gradient-to-br from-pink-500 to-purple-700 rounded flex items-center justify-center text-white font-bold text-xs">T</div>\cb1 \
+\cb3                       <span className="text-xl font-bold tracking-tight">TEMPOS</span>\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                     <p className="text-sm leading-relaxed mb-6 max-w-sm">\cb1 \
+\cb3                       TEMPOS\uc0\u12399 \u12289 \u12452 \u12531 \u12501 \u12523 \u12456 \u12531 \u12469 \u12540 \u12398 \u24433 \u38911 \u21147 \u12434 \u22770 \u19978 \u12395 \u22793 \u25563 \u12377 \u12427 \u12289 POS\u31292 \u20685 \u29305 \u21270 \u22411 \u12510 \u12540 \u12465 \u12486 \u12451 \u12531 \u12464 \u12477 \u12522 \u12517 \u12540 \u12471 \u12519 \u12531 \u12391 \u12377 \u12290 \cb1 \
+\cb3                     </p>\cb1 \
+\cb3                     <div className="text-xs text-slate-500">\cb1 \
+\cb3                       \uc0\u36939 \u21942 \u20250 \u31038 : \u26666 \u24335 \u20250 \u31038 ARVEL<br/>\cb1 \
+\cb3                       \uc0\u12306 000-0000 \u26481 \u20140 \u37117 \u28171 \u35895 \u21306 ...\cb1 \
+\cb3                     </div>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                   <div>\cb1 \
+\cb3                     <h4 className="text-white font-bold mb-4 text-sm">SERVICE</h4>\cb1 \
+\cb3                     <ul className="space-y-2 text-sm">\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">TEMPOS\uc0\u12392 \u12399 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u27231 \u33021 \u12539 \u29305 \u24500 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u23566 \u20837 \u20107 \u20363 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u26009 \u37329 \u12503 \u12521 \u12531 </a></li>\cb1 \
+\cb3                     </ul>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                   <div>\cb1 \
+\cb3                     <h4 className="text-white font-bold mb-4 text-sm">SUPPORT</h4>\cb1 \
+\cb3                     <ul className="space-y-2 text-sm">\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u12424 \u12367 \u12354 \u12427 \u36074 \u21839 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u36039 \u26009 \u35531 \u27714 </a></li>\cb1 \
+\cb3                       <li><a href="#" className="hover:text-white transition-colors">\uc0\u12503 \u12521 \u12452 \u12496 \u12471 \u12540 \u12509 \u12522 \u12471 \u12540 </a></li>\cb1 \
+\cb3                     </ul>\cb1 \
+\cb3                   </div>\cb1 \
+\cb3                 </div>\cb1 \
+\cb3                 <div className="container mx-auto px-4 md:px-6 mt-12 pt-8 border-t border-slate-800 text-center text-xs text-slate-600">\cb1 \
+\cb3                   &copy; 2025 TEMPOS / ARVEL Inc. All Rights Reserved.\cb1 \
+\cb3                 </div>\cb1 \
+\cb3               </footer>\cb1 \
+\cb3             </div>\cb1 \
+\cb3           );\cb1 \
+\cb3         \};\cb1 \
+\
+\cb3         const root = ReactDOM.createRoot(document.getElementById('root'));\cb1 \
+\cb3         root.render(<TEMPOS_Final_Design />);\cb1 \
+\cb3     \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
+}
